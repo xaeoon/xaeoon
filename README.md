@@ -26,8 +26,3 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
-### 📧 Contact
-
-[![Email](https://img.shields.io/badge/YOUR_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:EMAIL)
-
-</div>
