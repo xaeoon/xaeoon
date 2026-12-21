@@ -1,0 +1,17 @@
+{
+  "obot_template_version": "1.0.0",
+  "slug": "penguin",
+  "embedding_mode": "obot",
+  "embedding_model": "obot-embed",
+  "dim": 1024,
+  "normalized": true,
+  "content_hash": "24b0faee38fbead0a618d0062052d0ea4203d81069f4302acf4abf015d4d1fd9",
+  "chunk_count": 500,
+  "shards": [
+    {
+      "file": "embeddings-000.f16.npy",
+      "rows": 500,
+      "sha256": "b002681a5e7944d478575692556dd2dfc7570c0078fc454fe515b7217e028e05"
+    }
+  ]
+}

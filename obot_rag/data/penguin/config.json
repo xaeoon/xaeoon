@@ -1,0 +1,15 @@
+{
+  "id_field": null,
+  "text_fields": ["species", "island", "sex"],
+  "numeric_fields": ["bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g"],
+  "filter_fields": ["species", "island", "sex"],
+  "display_fields": ["species", "island", "sex", "bill_length_mm", "bill_depth_mm", "flipper_length_mm", "body_mass_g"],
+  "doc_summary": "\ud3ad\uadc4 500\ub9c8\ub9ac\uc758 \uc885(species), \uc11c\uc2dd \uc12c(island), \uc131\ubcc4, \ubd80\ub9ac \uae38\uc774\u00b7\uae4a\uc774, \ub0a0\uac1c(flipper) \uae38\uc774, \ubab8\ubb34\uac8c(g)\ub97c \ub2f4\uc740 \uce21\uc815 \ub370\uc774\ud130\uc785\ub2c8\ub2e4.",
+  "default_top_k": 10,
+  "query_task": "Find penguin records matching species, island, sex, or measurement conditions, or compute statistics over those measurements.",
+  "slug": "penguin",
+  "document": "penguin.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}
